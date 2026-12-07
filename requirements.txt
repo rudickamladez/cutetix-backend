@@ -10,7 +10,7 @@ redmail
 openpyxl
 python-multipart
 pyjwt
-passlib[argon2,bcrypt]>=1.7.4
+passlib[argon2,bcrypt]>=1.9.6
 uuid7
 cryptography
 alembic
